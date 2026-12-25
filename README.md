@@ -122,7 +122,7 @@ xss-csrf-lab/
 ## 7. Скриншоты
 
 <details>
-<summary><strong>Список иллюстраций в каталоге <code>screenshots/</code> · 7 файлов</strong></summary>
+<summary><strong>Развернуть иллюстрации · каталог <code>screenshots/</code> · 7 файлов</strong></summary>
 
 | Материал | Файл |
 | --- | --- |
@@ -133,6 +133,27 @@ xss-csrf-lab/
 | Журнал событий в терминале | `screenshots/04-collector-flag-terminal.png` |
 | Логи бота и состояние контейнеров | `screenshots/05-bot-logs.png` |
 | Дополнительные логи бота и nginx | `screenshots/06-bot-logs.png` |
+
+### 7.1. SQLi UNION — получение токена поддержки
+![SQLi UNION](screenshots/01-sqli-union.png)
+
+### 7.2. Login CSRF — сессия `support` в чате
+![Chat as support](screenshots/02-chat-support.png)
+
+### 7.3. Stored XSS в DOM чата
+![DOM XSS](screenshots/03-chat-dom-xss.png)
+
+### 7.4. Эксфильтрация флага — веб-лог коллектора
+![Collector log](screenshots/04-collector-flag.png)
+
+### 7.5. Эксфильтрация флага — терминал
+![Collector terminal](screenshots/04-collector-flag-terminal.png)
+
+### 7.6. Логи `admin-bot` и состояние контейнеров
+![Bot logs](screenshots/05-bot-logs.png)
+
+### 7.7. Дополнительные логи бота и nginx
+![Bot logs extra](screenshots/06-bot-logs.png)
 
 </details>
 
